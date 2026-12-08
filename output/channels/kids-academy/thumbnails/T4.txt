@@ -1,0 +1,10 @@
+─────────────────────────────────────────
+THUMBNAIL 4  [A — Title-led]
+
+Visual concept:   Girl in a yellow raincoat under a blue umbrella, a RAINDROP bounces off the umbrella with a surprised face
+Text overlay:     "Ten Little Raindrops Song"
+Text styling:     bubbly white letters with a soft dark-indigo #38375E shadow: 'Ten Little Raindrops' in 2 lines + 'Song' in yellow #FAE372, left side
+Emotion trigger:  A child sees a child of their own age = identification; the raindrop's surprise frozen mid-bounce = curiosity
+Style-matched prompt:
+Little girl in a yellow raincoat #F6E19B holding a round blue umbrella #1E88E5 on the right side, cropped at the waist by the bottom edge, looking up and laughing; round head, large white circle eyes with navy pupils #2A2550, pink cheeks #F28B9B, mitten hands, no outline; one RAINDROP character bouncing high off the umbrella with a surprised happy face; RAINDROP character: cartoon teardrop, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny open happy smile, no arms, no legs, flat fill, no outline. Brick wall #8D5F4A with rounded stones and a teal door #1E7FA0 in the background, olive grass #A5AE70, white rain dashes. Left 45% kept calm for the title. YouTube thumbnail 1280x720, 16:9, flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain, outline-less flat fills, bright saturated high-contrast colors, flat even light, no cast shadows, characters look straight at the viewer, small top-right corner kept clear for the logo. Negative: 3D render, CGI, photorealism, gradients, lens flare, heavy black outlines, anime, scary faces, sharp teeth, any text, letters, numbers, typography, logos, watermark, clutter, copyrighted characters.
+─────────────────────────────────────────

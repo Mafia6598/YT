@@ -1,0 +1,10 @@
+─────────────────────────────────────────
+THUMBNAIL 1  [A — Title-led]
+
+Visual concept:   Giant RAINDROP hero cut by the right edge of the frame, the friendly indigo storm cloud above-left, a tiny green frog peeking from the bottom corner
+Text overlay:     "Ten Little Raindrops"
+Text styling:     multicolor bubbly letters, each letter alternating #457FDB / #E64135 / #F5B83D / #6CC24A / #E0457B with a thick white outline, 3 stacked lines on the left: Ten / Little / Raindrops, bouncy baseline
+Emotion trigger:  Close-up face with huge eyes = instant eye contact; the frog is a small surprise for the child; the title is a familiar counting format for the parent
+Style-matched prompt:
+Giant RAINDROP character filling the right 50% of the frame, cropped by the right edge, smiling at the viewer; RAINDROP character: cartoon teardrop, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny open happy smile, no arms, no legs, flat fill, no outline. Above-left a big friendly indigo storm cloud #53539A with white circle eyes and a small smile, short white rain dashes; a tiny round green frog #6CC24A peeking from the bottom-left corner. Background flat sky blue #A6EAFF. Left 45% of the frame kept as a clean, calm sky area for the title. YouTube thumbnail 1280x720, 16:9, flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain, outline-less flat fills, bright saturated high-contrast colors, flat even light, no cast shadows, characters look straight at the viewer, small top-right corner kept clear for the logo. Negative: 3D render, CGI, photorealism, gradients, lens flare, heavy black outlines, anime, scary faces, sharp teeth, any text, letters, numbers, typography, logos, watermark, clutter, copyrighted characters.
+─────────────────────────────────────────

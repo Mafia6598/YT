@@ -1,0 +1,10 @@
+─────────────────────────────────────────
+THUMBNAIL 2  [A — Title-led (two-tone)]
+
+Visual concept:   A huge lavender-grey elephant on the right blowing a water fountain out of its trunk, a RAINDROP riding happily on top of the fountain
+Text overlay:     "Ten Little Raindrops"
+Text styling:     two-tone bubbly letters with a white outline: 'Ten Little' in teal-blue #3A7F96, 'Raindrops' in pink #E0457B, 2 stacked lines upper-left
+Emotion trigger:  Size comedy (giant elephant, tiny raindrop) + action at its peak = 'what's happening here?'; the elephant works as a mascot
+Style-matched prompt:
+Huge friendly lavender-grey elephant #9FA3C9 on the right side, cropped by the bottom and right frame edges, trunk raised high blowing a big arc of water; one RAINDROP character riding on top of the water arc laughing; RAINDROP character: cartoon teardrop, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny open happy smile, no arms, no legs, flat fill, no outline. Small yellow ducklings #F6E19B splashing at the bottom-right. Background olive-green grass #A5AE70 and sky blue #A6EAFF with a few rain dashes. Upper-left 45% kept clean for the title. YouTube thumbnail 1280x720, 16:9, flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain, outline-less flat fills, bright saturated high-contrast colors, flat even light, no cast shadows, characters look straight at the viewer, small top-right corner kept clear for the logo. Negative: 3D render, CGI, photorealism, gradients, lens flare, heavy black outlines, anime, scary faces, sharp teeth, any text, letters, numbers, typography, logos, watermark, clutter, copyrighted characters.
+─────────────────────────────────────────

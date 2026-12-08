@@ -1,0 +1,10 @@
+─────────────────────────────────────────
+THUMBNAIL 3  [B — Character-led (no text)]
+
+Visual concept:   Ten RAINDROPs slide down a rainbow in a row, the sun with a face peeks out from behind a cloud
+Text overlay:     "—"
+Text styling:     no text, logo only
+Emotion trigger:  A bright rainbow + a 'train' of identical drops = the urge to count them; works without words in any language
+Style-matched prompt:
+Ten identical RAINDROP characters sliding down a big soft flat rainbow in a neat diagonal row from upper-left to lower-right, each smiling at the viewer; RAINDROP character: cartoon teardrop, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny open happy smile, no arms, no legs, flat fill, no outline. A round smiling sun #F6E19B peeking from behind a small indigo cloud #53539A in the upper-left, teal hills #539585 and a sky-reflecting puddle at the bottom. Background clear sky blue #A6EAFF. Full-frame illustration, no empty text area. YouTube thumbnail 1280x720, 16:9, flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain, outline-less flat fills, bright saturated high-contrast colors, flat even light, no cast shadows, characters look straight at the viewer, small top-right corner kept clear for the logo. Negative: 3D render, CGI, photorealism, gradients, lens flare, heavy black outlines, anime, scary faces, sharp teeth, any text, letters, numbers, typography, logos, watermark, clutter, copyrighted characters.
+─────────────────────────────────────────

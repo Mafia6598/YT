@@ -1,0 +1,10 @@
+─────────────────────────────────────────
+THUMBNAIL 5  [A — Title-led (cozy variant)]
+
+Visual concept:   Cozy room at night: a boy presses his nose to the window, a RAINDROP on the other side of the glass looks right back at him
+Text overlay:     "Ten Little Raindrops"
+Text styling:     cream-white bubbly letters with a soft indigo shadow, 'Raindrops' in sky-cyan #7FD3F7, 3 stacked lines left
+Emotion trigger:  Intimacy of the 'eye to eye through the glass' moment + warm lamp glow; stands out among bright neighbours in the feed thanks to its darker palette
+Style-matched prompt:
+Cozy room with dusk-blue striped wallpaper #758CB3, a big window in the center-right with rain streaks; a little boy with brown hair inside, nose pressed to the glass, smiling; round head, large white circle eyes with navy pupils #2A2550, pink cheeks #F28B9B, mitten hand on the glass, no outline; on the outside of the glass one RAINDROP character pressed against it, looking back at the boy; RAINDROP character: cartoon teardrop, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny open happy smile, no arms, no legs, flat fill, no outline. Warm butter-yellow lamp glow #F6E19B in the left corner, indigo shadows #38375E. Left 40% kept simple for the title. YouTube thumbnail 1280x720, 16:9, flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain, outline-less flat fills, bright saturated high-contrast colors, flat even light, no cast shadows, characters look straight at the viewer, small top-right corner kept clear for the logo. Negative: 3D render, CGI, photorealism, gradients, lens flare, heavy black outlines, anime, scary faces, sharp teeth, any text, letters, numbers, typography, logos, watermark, clutter, copyrighted characters.
+─────────────────────────────────────────
