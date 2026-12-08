@@ -1,0 +1,12 @@
+═══════════════════════════════════════════
+[B003] 0:08 - 0:12
+Script segment: "(music intro)"
+
+IMAGE PROMPT:
+one RAINDROP character letting go from the bottom of the cloud and starting to fall, the cloud above watching. Setting — ENV_SKY: flat sky #A6EAFF, one big indigo storm cloud #53539A with soft scalloped edges and a gentle friendly face (white circle eyes, navy pupils, small smile), short white rain dashes. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. Camera: close-up on the falling raindrop, cloud edge in upper frame. Lighting: flat even daylight, cool cyan-teal temperature, no shadows. Mood: playful, curious. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters.
+
+Camera angle: close-up on the falling raindrop, cloud edge in upper frame
+Lighting:     flat even daylight, cool cyan-teal temperature, no shadows
+Mood:         playful, curious
+Action:       first raindrop drops off the cloud
+═══════════════════════════════════════════

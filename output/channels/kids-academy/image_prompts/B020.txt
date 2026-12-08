@@ -1,0 +1,12 @@
+═══════════════════════════════════════════
+[B020] 1:18 - 1:22
+Script segment: "splash, splash, splash! Pitter-patter, rain all day!"
+
+IMAGE PROMPT:
+two yellow ducklings flapping their wings in the puddle, water spray dots flying, the RAINDROP character laughing. Setting — ENV_POND: olive grass #A5AE70, small round pond #5FB8E8 with lily pads #539585, reeds #387C82, rainy sky #A6EAFF with white rain dashes. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. Camera: close-up on the puddle. Lighting: flat even daylight, cool cyan-teal temperature, no shadows. Mood: bouncy, joyful. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters.
+
+Camera angle: close-up on the puddle
+Lighting:     flat even daylight, cool cyan-teal temperature, no shadows
+Mood:         bouncy, joyful
+Action:       ducks splash three times
+═══════════════════════════════════════════

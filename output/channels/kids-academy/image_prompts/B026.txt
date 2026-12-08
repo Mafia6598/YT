@@ -1,0 +1,12 @@
+═══════════════════════════════════════════
+[B026] 1:43 - 1:47
+Script segment: "raindrop seven, it taps on the window, what does it say?"
+
+IMAGE PROMPT:
+RAINDROP character pressed against the outside of the glass, a little boy with brown hair inside leaning close to the window, curious. Setting — ENV_WINDOW_INTERIOR: dusk-blue striped wallpaper #758CB3, window with rain streaks on the glass, butter-yellow lamp glow #F6E19B, cozy indigo shadows #38375E. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. characters: round or oval heads with no outline, large white circle eyes with big navy pupils #2A2550, small pink cheeks #F28B9B, tiny curved smile, simple rounded bodies, mitten hands with no finger detail, soft grain texture. Camera: medium close-up, eye-level. Lighting: flat cozy light with soft butter-yellow lamp glow halo, indigo-blue room. Mood: cozy, curious. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters.
+
+Camera angle: medium close-up, eye-level
+Lighting:     flat cozy light with soft butter-yellow lamp glow halo, indigo-blue room
+Mood:         cozy, curious
+Action:       boy and raindrop look at each other through the glass
+═══════════════════════════════════════════
