@@ -1,0 +1,17 @@
+═══════════════════════════════════════════
+[V012] 0:45 - 0:49  (from B012)
+Script segment: "raindrop three, it lands on the roof and it rolls all the way,"
+
+Sub-beats:
+  0.0–1.3s: raindrop lands on the top tiles
+  1.3–2.7s: rolls down the slope
+  2.7–4.0s: motion arc trails behind it
+
+Camera move:  lateral pan following the drop
+SFX ambient:  rain on bricks and grass, faint gutter trickle
+SFX specific: rolling 'brrr' tick-tick over tiles
+Scene bans:   no fast blur
+
+VIDEO PROMPT:
+4-second animated shot. Start frame: RAINDROP character rolling down the pink roof tiles #F2847A, a short curved motion arc behind it. Setting — ENV_HOUSE_FRONT: brick wall #8D5F4A with rounded stone shapes, white-framed window, teal door #1E7FA0, olive grass #A5AE70, flower pots, rainy sky strip #A6EAFF with white rain dashes at top. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. Motion: raindrop lands on the top tiles; then rolls down the slope; then motion arc trails behind it. Camera: lateral pan following the drop. Animation: smooth limited 2D cut-out animation, gentle squash-and-stretch, 12 fps on twos feel, characters keep exact shapes and colors. Lighting: flat even daylight, cool cyan-teal temperature, no shadows. Mood: playful, energetic. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters, morphing, flicker, camera shake, no fast blur.
+═══════════════════════════════════════════

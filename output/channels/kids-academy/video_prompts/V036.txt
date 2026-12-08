@@ -1,0 +1,17 @@
+═══════════════════════════════════════════
+[V036] 2:25 - 2:30  (from B036)
+Script segment: "raindrop ten, it lands on the elephant, who gives it a spray,"
+
+Sub-beats:
+  0.0–1.7s: raindrop lands on the trunk tip
+  1.7–3.3s: elephant raises the trunk
+  3.3–5.0s: elephant blows a water spray upward
+
+Camera move:  slow tilt up along the trunk
+SFX ambient:  rain on water surface, light reed rustle
+SFX specific: soft 'plip', trumpet toot, spray 'fssh'
+Scene bans:   no aggressive spraying at characters' faces
+
+VIDEO PROMPT:
+5-second animated shot. Start frame: RAINDROP character landing on the tip of the elephant's raised trunk, the lavender-grey elephant #9FA3C9 blowing a water spray upward. Setting — ENV_POND: olive grass #A5AE70, small round pond #5FB8E8 with lily pads #539585, reeds #387C82, rainy sky #A6EAFF with white rain dashes. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. Motion: raindrop lands on the trunk tip; then elephant raises the trunk; then elephant blows a water spray upward. Camera: slow tilt up along the trunk. Animation: smooth limited 2D cut-out animation, gentle squash-and-stretch, 12 fps on twos feel, characters keep exact shapes and colors. Lighting: flat even daylight, cool cyan-teal temperature, no shadows. Mood: funny, playful. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters, morphing, flicker, camera shake, no aggressive spraying at characters' faces.
+═══════════════════════════════════════════

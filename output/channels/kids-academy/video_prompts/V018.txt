@@ -1,0 +1,17 @@
+═══════════════════════════════════════════
+[V018] 1:10 - 1:14  (from B018)
+Script segment: "A puddle! Pitter-patter, raindrop five,"
+
+Sub-beats:
+  0.0–1.3s: ducklings paddle at the puddle edge
+  1.3–2.7s: raindrop five falls
+  2.7–4.0s: ducklings look up
+
+Camera move:  slow push-in
+SFX ambient:  rain on water surface, light reed rustle
+SFX specific: duckling peeps, descending whistle
+Scene bans:   no adult duck
+
+VIDEO PROMPT:
+4-second animated shot. Start frame: a round puddle with two yellow ducklings #F6E19B with orange beaks #E98A2B at its edge, a fifth RAINDROP character falling toward the water. Setting — ENV_POND: olive grass #A5AE70, small round pond #5FB8E8 with lily pads #539585, reeds #387C82, rainy sky #A6EAFF with white rain dashes. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. Motion: ducklings paddle at the puddle edge; then raindrop five falls; then ducklings look up. Camera: slow push-in. Animation: smooth limited 2D cut-out animation, gentle squash-and-stretch, 12 fps on twos feel, characters keep exact shapes and colors. Lighting: flat even daylight, cool cyan-teal temperature, no shadows. Mood: cheerful, anticipating. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters, morphing, flicker, camera shake, no adult duck.
+═══════════════════════════════════════════

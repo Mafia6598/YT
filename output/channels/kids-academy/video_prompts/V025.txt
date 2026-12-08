@@ -1,0 +1,17 @@
+═══════════════════════════════════════════
+[V025] 1:39 - 1:43  (from B025)
+Script segment: "A window! Pitter-patter, raindrop seven,"
+
+Sub-beats:
+  0.0–1.3s: cozy room, lamp glows
+  1.3–2.7s: rain streaks run down the glass
+  2.7–4.0s: raindrop seven flies toward the window
+
+Camera move:  slow push-in toward the window
+SFX ambient:  muffled rain on glass, warm quiet room tone
+SFX specific: muffled descending whistle
+Scene bans:   no dark scary room
+
+VIDEO PROMPT:
+4-second animated shot. Start frame: view from inside the cozy room toward a rainy window, a seventh RAINDROP character approaching the glass from outside. Setting — ENV_WINDOW_INTERIOR: dusk-blue striped wallpaper #758CB3, window with rain streaks on the glass, butter-yellow lamp glow #F6E19B, cozy indigo shadows #38375E. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. Motion: cozy room, lamp glows; then rain streaks run down the glass; then raindrop seven flies toward the window. Camera: slow push-in toward the window. Animation: smooth limited 2D cut-out animation, gentle squash-and-stretch, 12 fps on twos feel, characters keep exact shapes and colors. Lighting: flat cozy light with soft butter-yellow lamp glow halo, indigo-blue room. Mood: cozy, curious. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters, morphing, flicker, camera shake, no dark scary room.
+═══════════════════════════════════════════

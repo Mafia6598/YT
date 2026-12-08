@@ -1,0 +1,17 @@
+═══════════════════════════════════════════
+[V023] 1:30 - 1:34  (from B023)
+Script segment: "mew, mew, mew! Pitter-patter, rain all day!"
+
+Sub-beats:
+  0.0–1.3s: hay pile wiggles
+  1.3–2.7s: ears and eyes peek out
+  2.7–4.0s: kitten mews three times, raindrop sits on top
+
+Camera move:  slow push-in
+SFX ambient:  rain on bricks and grass, faint gutter trickle
+SFX specific: three soft 'mew' sounds
+Scene bans:   no kitten full body
+
+VIDEO PROMPT:
+4-second animated shot. Start frame: only the kitten's ears and big eyes peeking out of the golden hay pile #F6E19B, the RAINDROP character sitting on top of the hay. Setting — ENV_HOUSE_FRONT: brick wall #8D5F4A with rounded stone shapes, white-framed window, teal door #1E7FA0, olive grass #A5AE70, flower pots, rainy sky strip #A6EAFF with white rain dashes at top. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. Motion: hay pile wiggles; then ears and eyes peek out; then kitten mews three times, raindrop sits on top. Camera: slow push-in. Animation: smooth limited 2D cut-out animation, gentle squash-and-stretch, 12 fps on twos feel, characters keep exact shapes and colors. Lighting: flat even daylight, cool cyan-teal temperature, no shadows. Mood: cute, funny. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters, morphing, flicker, camera shake, no kitten full body.
+═══════════════════════════════════════════

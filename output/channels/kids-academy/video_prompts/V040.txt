@@ -1,0 +1,17 @@
+═══════════════════════════════════════════
+[V040] 2:42 - 2:46  (from B040)
+Script segment: "(music)"
+
+Sub-beats:
+  0.0–1.3s: friends appear on the hills
+  1.3–2.7s: everyone waves
+  2.7–4.0s: bee loops above them
+
+Camera move:  slow pull-back wide
+SFX ambient:  rain stopped, cheerful birdsong, light breeze
+SFX specific: music-bed, cheerful birdsong
+Scene bans:   no new characters
+
+VIDEO PROMPT:
+4-second animated shot. Start frame: all the friends on the teal hills under the rainbow waving: the bee, the girl with the blue umbrella, the ducklings, the kitten, the frog, the elephant. Setting — ENV_RAINBOW: clear sky #A6EAFF, round sun #F6E19B, soft flat rainbow arcs, teal hills #539585, puddles reflecting the sky. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. characters: round or oval heads with no outline, large white circle eyes with big navy pupils #2A2550, small pink cheeks #F28B9B, tiny curved smile, simple rounded bodies, mitten hands with no finger detail, soft grain texture. Motion: friends appear on the hills; then everyone waves; then bee loops above them. Camera: slow pull-back wide. Animation: smooth limited 2D cut-out animation, gentle squash-and-stretch, 12 fps on twos feel, characters keep exact shapes and colors. Lighting: bright flat sunny light, warm yellow accent, no shadows. Mood: happy, celebratory. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters, morphing, flicker, camera shake, no new characters.
+═══════════════════════════════════════════

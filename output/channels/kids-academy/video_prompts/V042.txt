@@ -1,0 +1,17 @@
+═══════════════════════════════════════════
+[V042] 2:50 - 2:55  (from B042)
+Script segment: "Thanks for singing!"
+
+Sub-beats:
+  0.0–1.7s: raindrops wave goodbye
+  1.7–3.3s: cloud smiles and winks
+  3.3–5.0s: raindrops bounce once
+
+Camera move:  locked
+SFX ambient:  soft steady rain patter, gentle wind
+SFX specific: soft chime, small 'bye' giggles
+Scene bans:   no text
+
+VIDEO PROMPT:
+5-second animated shot. Start frame: ten RAINDROP characters in a row waving goodbye under the smiling indigo cloud, the rain stopped, clear sky #A6EAFF. Setting — ENV_SKY: flat sky #A6EAFF, one big indigo storm cloud #53539A with soft scalloped edges and a gentle friendly face (white circle eyes, navy pupils, small smile), short white rain dashes. RAINDROP: small cartoon teardrop character, body sky-cyan #7FD3F7 with lighter highlight #BDF0FE on the upper-left, two large white circle eyes with navy pupils #2A2550, pink cheek dots #F28B9B, tiny smile, no arms, no legs, flat fill, no outline. Motion: raindrops wave goodbye; then cloud smiles and winks; then raindrops bounce once. Camera: locked. Animation: smooth limited 2D cut-out animation, gentle squash-and-stretch, 12 fps on twos feel, characters keep exact shapes and colors. Lighting: flat even daylight, cool cyan-teal temperature, no shadows. Mood: warm, friendly. Style: flat 2D children's book illustration in the Bumblebee Classroom style, shape-based vector with subtle risograph grain texture, outline-less flat fills, thin hand-drawn dark lines only on small details, flat even lighting, no cast shadows, 16:9 frame, bottom 15% kept simple and low-detail for captions, top-right corner kept empty for logo. Negative: 3D render, CGI, photorealism, glossy plastic, gradients, lens flare, cast shadows, heavy black outlines, anime, manga, stickman, realistic anatomy, fingers detail, scary faces, sharp teeth, text, letters, captions, subtitles, logos, watermark, frame borders, clutter in bottom 15%, busy top-right corner, copyrighted characters, morphing, flicker, camera shake, no text.
+═══════════════════════════════════════════
