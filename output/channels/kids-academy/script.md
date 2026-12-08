@@ -115,5 +115,5 @@ A rainbow! Pitter-patter, what fun!
 
 ## Outro
 [02:50]
-Thanks for singing! Subscribe for new songs, and find our apps below!
+Thanks for singing! Subscribe for new songs, and sing along with more!
 (music out 03:00)

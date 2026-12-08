@@ -1,6 +1,6 @@
 ═══════════════════════════════════════════
 [V043] 2:55 - 3:00  (from B043)
-Script segment: "Subscribe for new songs, and find our apps below!"
+Script segment: "Subscribe for new songs, and sing along with more!"
 
 Sub-beats:
   0.0–1.7s: characters bounce gently in the left third
